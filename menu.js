@@ -1,6 +1,6 @@
 var data = {
   centos: [["Cento de doces tradicionais", "17g cada • R$ 180,00"], ["Cento de doces especiais", "23g cada • R$ 230,00"], ["Cento de doces especiais II", "23g cada • R$ 260,00"]],
-  caixas: [["Caixa com 6 doces", "23g cada • R$ 15,00"], ["Caixa com 12 doces", "23g cada • R$ 30,00"], ["Caixa com 25 doces", "23g cada • R$ 65,00"], ["Caixa com 50 doces", "23g cada • R$ 125,00"]],
+  caixas: [["Doce gourmet avulso", "23 a 26g cada • R$ 3,00 a unidade"], ["Caixa com 6 doces", "23 a 26g cada • R$ 18,00"], ["Caixa com 12 doces", "23 a 26g cada • R$ 36,00"], ["Caixa com 25 doces", "23 a 26g cada • R$ 75,00"], ["Caixa com 50 doces", "23 a 26g cada • R$ 125,00"]],
   tradicionais: [["Branquinho"], ["Brigadeiro ao Blend"], ["Beijinho"]],
   especiais: [["Ninho com Nutella", "", "imagens/Captura de tela 2026-11-03 181111.png"], ["Churros", "Feito com canela e acabamento em doce de leite"], ["Ferrero Rocher", "", "imagens/Captura de tela 2026-11-03 181123.png"], ["Café", "", "imagens/Captura de tela 2026-11-04 094539.png"], ["Moranguinho"], ["Limão siciliano"], ["Amendoim"], ["Paçoca (massa branca ou preta)"], ["Stikadinho massa chocolate"], ["Stikadinho massa morango", "", "imagens/Captura de tela 2026-11-03 183236.png"], ["Beijinho com leite Ninho"], ["Brigadeiro meio amargo"]],
   especiais2: [["Surpresa de uva verde"], ["Nozes"], ["Floresta negra"], ["Bombom de morango"]],
